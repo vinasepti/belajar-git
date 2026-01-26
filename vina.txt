@@ -1,3 +1,6 @@
 ini file yg dibuat vina
 
 test restore
+test restore kedua
+
+posisi detached HEAD
